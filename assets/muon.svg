@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="104" viewBox="0 0 880 104" role="img" aria-labelledby="title">
+  <title id="title">Detector layers and acquisition signal</title>
+  <defs>
+    <linearGradient id="panel"><stop stop-color="#0a121c"/><stop offset=".66" stop-color="#142c3a"/><stop offset="1" stop-color="#0a121c"/></linearGradient>
+    <linearGradient id="metal" x2=".6" y2="1"><stop stop-color="#daeaf4"/><stop offset="1" stop-color="#476a80"/></linearGradient>
+    <radialGradient id="shadow"><stop stop-color="#000" stop-opacity=".72"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="1" y="1" width="878" height="102" rx="16" fill="url(#panel)" stroke="#3b5567"/>
+  <g fill="none" stroke="#5cc9e4" stroke-opacity=".28">
+    <path d="M30 43h282l34 17h64m-380 8h208l27-13h55m-265 30h260l37-18h48m110-10h47l69-34h219m-312 45h97l28-14h167m-289 27h195l28-14h83"/>
+  </g>
+  <g transform="translate(359 3) scale(.95)">
+    <ellipse cx="87" cy="86" rx="86" ry="16" fill="url(#shadow)"/>
+    <g fill="#265266" fill-opacity=".75" stroke="#76d9ea"><path d="m20 69 61-30 69 34-61 30z"/><path d="m20 54 61-30 69 34-61 30z"/><path d="m20 39 61-30 69 34-61 30z"/></g><path d="m59 10 37 75 18-8 8-14 15 1 16-14" fill="none" stroke="#a0f9ff" stroke-width="2.5" stroke-dasharray="5 4"/>
+  </g>
+</svg>

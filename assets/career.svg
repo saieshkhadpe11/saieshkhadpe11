@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="64" viewBox="0 0 880 64" role="img" aria-labelledby="title">
+  <title id="title">Career milestones</title>
+  <rect x="1" y="1" width="878" height="62" rx="15" fill="#101c28" stroke="#3b5567"/>
+  <path d="M64 32h752" stroke="#28849d" stroke-width="2"/>
+  <path d="M34 46h152l31-14m401 0 33-15h195" fill="none" stroke="#3d6072"/>
+  <path d="m64 23 17 9-17 9-17-9z" fill="#1e5266" stroke="#7cecf4"/><path d="m64 28 7 4-7 4-7-4z" fill="#c1f6ff"/>
+  <path d="m189 23 17 9-17 9-17-9z" fill="#1e5266" stroke="#7cecf4"/><path d="m189 28 7 4-7 4-7-4z" fill="#c1f6ff"/>
+  <path d="m315 23 17 9-17 9-17-9z" fill="#1e5266" stroke="#7cecf4"/><path d="m315 28 7 4-7 4-7-4z" fill="#c1f6ff"/>
+  <path d="m440 23 17 9-17 9-17-9z" fill="#1e5266" stroke="#7cecf4"/><path d="m440 28 7 4-7 4-7-4z" fill="#c1f6ff"/>
+  <path d="m565 23 17 9-17 9-17-9z" fill="#1e5266" stroke="#7cecf4"/><path d="m565 28 7 4-7 4-7-4z" fill="#c1f6ff"/>
+  <path d="m691 23 17 9-17 9-17-9z" fill="#1e5266" stroke="#7cecf4"/><path d="m691 28 7 4-7 4-7-4z" fill="#c1f6ff"/>
+  <path d="m816 23 17 9-17 9-17-9z" fill="#1e5266" stroke="#7cecf4"/><path d="m816 28 7 4-7 4-7-4z" fill="#c1f6ff"/>
+</svg>

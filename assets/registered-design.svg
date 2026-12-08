@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="104" viewBox="0 0 880 104" role="img" aria-labelledby="title">
+  <title id="title">Industrial appliance monitoring registered design</title>
+  <defs>
+    <linearGradient id="panel"><stop stop-color="#0a121c"/><stop offset=".66" stop-color="#142c3a"/><stop offset="1" stop-color="#0a121c"/></linearGradient>
+    <linearGradient id="metal" x2=".6" y2="1"><stop stop-color="#daeaf4"/><stop offset="1" stop-color="#476a80"/></linearGradient>
+    <radialGradient id="shadow"><stop stop-color="#000" stop-opacity=".72"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="1" y="1" width="878" height="102" rx="16" fill="url(#panel)" stroke="#3b5567"/>
+  <g fill="none" stroke="#5cc9e4" stroke-opacity=".28">
+    <path d="M30 43h282l34 17h64m-380 8h208l27-13h55m-265 30h260l37-18h48m110-10h47l69-34h219m-312 45h97l28-14h167m-289 27h195l28-14h83"/>
+  </g>
+  <g transform="translate(359 3) scale(.95)">
+    <ellipse cx="87" cy="86" rx="86" ry="16" fill="url(#shadow)"/>
+    <path d="m19 64 64-31 71 35-64 31z" fill="#1a4255" stroke="#6fcfdc"/><path d="M58 57V30l25-12 31 15v26L88 72z" fill="url(#metal)" stroke="#a2e1ee"/><path d="m58 30 30 15 26-12m-26 12v27" fill="none" stroke="#27465a" stroke-width="2"/><ellipse cx="75" cy="46" rx="8" ry="6" fill="#1c4c62" stroke="#89f6ff"/><path d="m63 74 27 12 35-17" fill="none" stroke="#83f2ff"/>
+  </g>
+</svg>

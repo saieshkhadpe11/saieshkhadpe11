@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="104" viewBox="0 0 880 104" role="img" aria-labelledby="title">
+  <title id="title">Articulated robotic arm</title>
+  <defs>
+    <linearGradient id="panel"><stop stop-color="#0a121c"/><stop offset=".66" stop-color="#142c3a"/><stop offset="1" stop-color="#0a121c"/></linearGradient>
+    <linearGradient id="metal" x2=".6" y2="1"><stop stop-color="#daeaf4"/><stop offset="1" stop-color="#476a80"/></linearGradient>
+    <radialGradient id="shadow"><stop stop-color="#000" stop-opacity=".72"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="1" y="1" width="878" height="102" rx="16" fill="url(#panel)" stroke="#3b5567"/>
+  <g fill="none" stroke="#5cc9e4" stroke-opacity=".28">
+    <path d="M30 43h282l34 17h64m-380 8h208l27-13h55m-265 30h260l37-18h48m110-10h47l69-34h219m-312 45h97l28-14h167m-289 27h195l28-14h83"/>
+  </g>
+  <g transform="translate(359 3) scale(.95)">
+    <ellipse cx="87" cy="86" rx="86" ry="16" fill="url(#shadow)"/>
+    <path d="m20 71 54-26 67 32-55 25z" fill="#254255" stroke="#77cde2"/><path d="M83 77V57l27-20-32-22-25 14" fill="none" stroke="#314a5f" stroke-width="16" stroke-linejoin="round"/><path d="M83 74V57l27-20-32-22-25 14" fill="none" stroke="#b6d5e5" stroke-width="7" stroke-linejoin="round"/><g fill="#6ff0ff"><circle cx="83" cy="57" r="5"/><circle cx="110" cy="37" r="5"/><circle cx="78" cy="15" r="5"/></g><path d="m55 25-12 2-5 9m14-4-2 10-10 4" fill="none" stroke="#85eefa" stroke-width="3"/>
+  </g>
+</svg>

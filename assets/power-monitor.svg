@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="104" viewBox="0 0 880 104" role="img" aria-labelledby="title">
+  <title id="title">Wireless power monitor</title>
+  <defs>
+    <linearGradient id="panel"><stop stop-color="#0a121c"/><stop offset=".66" stop-color="#142c3a"/><stop offset="1" stop-color="#0a121c"/></linearGradient>
+    <linearGradient id="metal" x2=".6" y2="1"><stop stop-color="#daeaf4"/><stop offset="1" stop-color="#476a80"/></linearGradient>
+    <radialGradient id="shadow"><stop stop-color="#000" stop-opacity=".72"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="1" y="1" width="878" height="102" rx="16" fill="url(#panel)" stroke="#3b5567"/>
+  <g fill="none" stroke="#5cc9e4" stroke-opacity=".28">
+    <path d="M30 43h282l34 17h64m-380 8h208l27-13h55m-265 30h260l37-18h48m110-10h47l69-34h219m-312 45h97l28-14h167m-289 27h195l28-14h83"/>
+  </g>
+  <g transform="translate(359 3) scale(.95)">
+    <ellipse cx="87" cy="86" rx="86" ry="16" fill="url(#shadow)"/>
+    <path d="m14 61 53-25 65 32-53 26z" fill="#254959" stroke="#77cde2"/><path d="m39 46 37-18 28 14-37 19z" fill="url(#metal)"/><path d="m39 46 28 15v19L39 65zm28 15 37-19v19L67 80z" fill="#244152" stroke="#63889c"/><path d="m76 68 6-10 5 1 6-8" fill="none" stroke="#80f6ff" stroke-width="2"/><path d="M111 21q14 8 0 19m10-23q21 11 0 27m10-31q26 14 0 35" fill="none" stroke="#75eeea" stroke-width="2"/>
+  </g>
+</svg>

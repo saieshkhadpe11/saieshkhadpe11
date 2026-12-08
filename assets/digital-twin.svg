@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="104" viewBox="0 0 880 104" role="img" aria-labelledby="title">
+  <title id="title">FPGA and digital twin</title>
+  <defs>
+    <linearGradient id="panel"><stop stop-color="#0a121c"/><stop offset=".66" stop-color="#142c3a"/><stop offset="1" stop-color="#0a121c"/></linearGradient>
+    <linearGradient id="metal" x2=".6" y2="1"><stop stop-color="#daeaf4"/><stop offset="1" stop-color="#476a80"/></linearGradient>
+    <radialGradient id="shadow"><stop stop-color="#000" stop-opacity=".72"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="1" y="1" width="878" height="102" rx="16" fill="url(#panel)" stroke="#3b5567"/>
+  <g fill="none" stroke="#5cc9e4" stroke-opacity=".28">
+    <path d="M30 43h282l34 17h64m-380 8h208l27-13h55m-265 30h260l37-18h48m110-10h47l69-34h219m-312 45h97l28-14h167m-289 27h195l28-14h83"/>
+  </g>
+  <g transform="translate(359 3) scale(.95)">
+    <ellipse cx="87" cy="86" rx="86" ry="16" fill="url(#shadow)"/>
+    <path d="m15 61 54-26 47 23-54 27z" fill="#1d4759" stroke="#73c6df"/><path d="m36 60 24-12 23 11-24 12z" fill="url(#metal)"/><path d="m107 34 58-28v45l-58 29z" fill="#152a3a" stroke="#8eeef8"/><path d="m114 62 11-12 8 3 11-20 8 6 7-10" fill="none" stroke="#78ffff" stroke-width="2"/><path d="m75 65 20-10 7 3 9-5" fill="none" stroke="#86f4fa" stroke-dasharray="3 3"/>
+  </g>
+</svg>
