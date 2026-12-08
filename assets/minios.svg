@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="130" viewBox="0 0 880 130" role="img" aria-labelledby="title">
+  <title id="title">MiniOS — Interactive CPU scheduling</title>
+  <defs>
+    <linearGradient id="panel"><stop stop-color="#0c121b"/><stop offset="1" stop-color="#132a38"/></linearGradient>
+    <radialGradient id="shadow"><stop stop-color="#000" stop-opacity=".9"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="1" y="1" width="878" height="128" rx="18" fill="url(#panel)" stroke="#3a5061"/>
+  <path d="M28 12h101l32 16h36m296 81h92l46-23h93l34-17h50m-236 42h85l24-12h102" fill="none" stroke="#75e5cb" opacity=".19"/>
+  <g transform="translate(30 4)">
+    <ellipse cx="85" cy="91" rx="84" ry="22" fill="url(#shadow)"/>
+    <path d="M18 66 81 35l66 32-64 32z" fill="#173631" stroke="#6cac9f"/><path d="m34 57 12-6 43 21-12 6z" fill="#397e72"/><path d="m50 49 12-6 59 29-12 6z" fill="#79e1c7"/><path d="m66 41 12-6 31 15-12 6z" fill="#508ea0"/><path d="m86 30 32 16v-9l20 10" fill="none" stroke="#a3fce5" stroke-width="2"/>
+  </g>
+  <g font-family="system-ui, Segoe UI, sans-serif">
+    <text x="212" y="62" font-size="33" font-weight="650" fill="#e9f3f9">MiniOS</text>
+    <text x="213" y="92" font-size="17" fill="#aac0cf">Interactive CPU scheduling</text>
+  </g>
+  <circle cx="818" cy="65" r="21" fill="#102632" stroke="#416a7a"/>
+  <path d="M810 73l16-16m-12 0h12v12" fill="none" stroke="#75e5cb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

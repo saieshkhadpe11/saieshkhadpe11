@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="154" viewBox="0 0 880 154" role="img" aria-labelledby="title">
+  <title id="title">BARC: research internship and research collaboration. Bharat Space Education Research Centre: software development.</title>
+  <rect x="1" y="1" width="878" height="152" rx="18" fill="#0b121c" stroke="#3a5061"/>
+  <g fill="none" stroke="#3f7890" stroke-width="1.5">
+    <path d="M34 39v25m0 47v20M34 39h23m-23 72h23"/>
+    <path d="M72 79h730l22-11h22" stroke="#273b4c"/>
+  </g>
+  <g fill="#7af0ff"><circle cx="34" cy="39" r="4"/><circle cx="34" cy="111" r="4"/></g>
+  <g font-family="system-ui, Segoe UI, sans-serif" fill="#e6f0f6" font-size="19" font-weight="600">
+    <text x="70" y="37">Bhabha Atomic Research Centre (BARC)</text>
+    <text x="70" y="109">Bharat Space Education Research Centre</text>
+  </g>
+  <g font-family="system-ui, Segoe UI, sans-serif" fill="#a9c2d2" font-size="15">
+    <text x="70" y="60">Research internship → Research collaboration</text>
+    <text x="70" y="132">Software development</text>
+  </g>
+</svg>

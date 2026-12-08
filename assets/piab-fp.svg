@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="130" viewBox="0 0 880 130" role="img" aria-labelledby="title">
+  <title id="title">PIAB-FP — Physics-inspired floorplanning</title>
+  <defs>
+    <linearGradient id="panel"><stop stop-color="#0c121b"/><stop offset="1" stop-color="#132a38"/></linearGradient>
+    <radialGradient id="shadow"><stop stop-color="#000" stop-opacity=".9"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="1" y="1" width="878" height="128" rx="18" fill="url(#panel)" stroke="#3a5061"/>
+  <path d="M28 12h101l32 16h36m296 81h92l46-23h93l34-17h50m-236 42h85l24-12h102" fill="none" stroke="#67efff" opacity=".19"/>
+  <g transform="translate(30 4)">
+    <ellipse cx="85" cy="91" rx="84" ry="22" fill="url(#shadow)"/>
+    <path d="M18 59 77 28l66 33-61 32z" fill="#142d3c" stroke="#6eafc4"/><g fill="#33788b" stroke="#83ecf7"><path d="m27 58 17-9 19 10-17 9z"/><path d="m60 44 17-9 19 10-17 9z"/><path d="m58 73 19-10 17 9-18 10z"/><path d="m98 61 15-8 17 9-15 8z"/></g><path d="M45 58 77 44l37 17-37 13z" fill="none" stroke="#7af1ff" stroke-dasharray="2 4"/>
+  </g>
+  <g font-family="system-ui, Segoe UI, sans-serif">
+    <text x="212" y="62" font-size="33" font-weight="650" fill="#e9f3f9">PIAB-FP</text>
+    <text x="213" y="92" font-size="17" fill="#aac0cf">Physics-inspired floorplanning</text>
+  </g>
+  <circle cx="818" cy="65" r="21" fill="#102632" stroke="#416a7a"/>
+  <path d="M810 73l16-16m-12 0h12v12" fill="none" stroke="#67efff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

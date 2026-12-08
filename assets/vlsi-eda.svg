@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="130" viewBox="0 0 880 130" role="img" aria-labelledby="title">
+  <title id="title">VLSI EDA Toolkit — Floorplan · Route · Analyze</title>
+  <defs>
+    <linearGradient id="panel"><stop stop-color="#0c121b"/><stop offset="1" stop-color="#132a38"/></linearGradient>
+    <radialGradient id="shadow"><stop stop-color="#000" stop-opacity=".9"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="1" y="1" width="878" height="128" rx="18" fill="url(#panel)" stroke="#3a5061"/>
+  <path d="M28 12h101l32 16h36m296 81h92l46-23h93l34-17h50m-236 42h85l24-12h102" fill="none" stroke="#93caef" opacity=".19"/>
+  <g transform="translate(30 4)">
+    <ellipse cx="85" cy="91" rx="84" ry="22" fill="url(#shadow)"/>
+    <path d="m18 64 63-33 66 34-63 33z" fill="#122639" stroke="#639ebc"/><path d="m18 53 63-33 66 34-63 33z" fill="#244962" stroke="#a2d1ec"/><path d="m31 54 17 9 27-14 13 7 25-13m-50-11 24 13 15-8m-28 39 28-15 11 6 20-11" fill="none" stroke="#a6eaff" stroke-width="2"/><circle cx="75" cy="49" r="3" fill="#d5fbff"/><circle cx="102" cy="61" r="3" fill="#d5fbff"/>
+  </g>
+  <g font-family="system-ui, Segoe UI, sans-serif">
+    <text x="212" y="62" font-size="33" font-weight="650" fill="#e9f3f9">VLSI EDA Toolkit</text>
+    <text x="213" y="92" font-size="17" fill="#aac0cf">Floorplan · Route · Analyze</text>
+  </g>
+  <circle cx="818" cy="65" r="21" fill="#102632" stroke="#416a7a"/>
+  <path d="M810 73l16-16m-12 0h12v12" fill="none" stroke="#93caef" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

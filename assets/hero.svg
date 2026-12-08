@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="330" viewBox="0 0 880 330" role="img" aria-labelledby="title desc">
+  <title id="title">Saiesh Khadpe</title>
+  <desc id="desc">Electronics Engineer, FPGA and IC Design, Research. A metallic semiconductor package glows over a midnight circuit board.</desc>
+  <defs>
+    <radialGradient id="board" cx=".78" cy=".48" r=".77"><stop stop-color="#153446"/><stop offset=".53" stop-color="#0a1521"/><stop offset="1" stop-color="#06090f"/></radialGradient>
+    <linearGradient id="metal" x2=".7" y2="1"><stop stop-color="#eefbff"/><stop offset=".4" stop-color="#93aabc"/><stop offset="1" stop-color="#2c4459"/></linearGradient>
+    <linearGradient id="die" x2=".7" y2="1"><stop stop-color="#83f5ff"/><stop offset=".22" stop-color="#257b9a"/><stop offset="1" stop-color="#102330"/></linearGradient>
+    <linearGradient id="type" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#a6bfce"/></linearGradient>
+    <pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse"><path d="M23 0H0v23" fill="none" stroke="#6eb4de" stroke-opacity=".12"/></pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="878" height="328" rx="24"/></clipPath>
+    <clipPath id="typing"><rect x="50" y="194" width="385" height="29"><animate attributeName="width" dur="2.8s" values="0;13;27;43;59;76;93;112;127;146;165;183;199;217;232;247;262;284;303;325;385" calcMode="discrete" fill="freeze"/></rect></clipPath>
+    <path id="signal" d="M555 246H481l-28 14H344m443-78h28l27-14h60m-175-70 43-22h54l31-15h56"/>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="880" height="330" fill="url(#board)"/>
+    <rect x="428" width="452" height="330" fill="url(#grid)" opacity=".65"/>
+    <g fill="none" stroke="#4aadc8" stroke-opacity=".35" stroke-width="1.2">
+      <path d="M757 120l22 -11h38l22 -11h46"/><path d="M568 181l-27 13.5h-28l-26 13h-32"/>
+    <path d="M772 127.5l22 -11h38l21 -11h41"/><path d="M583 188.5l-27 13.5h-31l-26 13h-30"/>
+    <path d="M787 135l22 -11h38l20 -11h36"/><path d="M598 196l-27 13.5h-34l-26 13h-28"/>
+    <path d="M802 142.5l22 -11h38l19 -11h31"/><path d="M613 203.5l-27 13.5h-37l-26 13h-26"/>
+    <path d="M817 150l22 -11h38l18 -11h26"/><path d="M628 211l-27 13.5h-40l-26 13h-24"/>
+    <path d="M832 157.5l22 -11h38l17 -11h21"/><path d="M643 218.5l-27 13.5h-43l-26 13h-22"/>
+    <path d="M847 165l22 -11h38l16 -11h16"/><path d="M658 226l-27 13.5h-46l-26 13h-20"/>
+    <path d="M862 172.5l22 -11h38l15 -11h11"/><path d="M673 233.5l-27 13.5h-49l-26 13h-18"/>
+      <use href="#signal"/>
+    </g>
+    <use href="#signal" fill="none" stroke="#68f4ff" stroke-width="1.5" stroke-dasharray="12 220" opacity="0">
+      <animate attributeName="opacity" values="0;.8;.8;0" dur="2.4s" repeatCount="2"/>
+      <animate attributeName="stroke-dashoffset" from="232" to="0" dur="2.4s" repeatCount="2"/>
+    </use>
+    <path d="m512 184 148-74 167 82-150 76z" fill="#000" opacity=".55"/>
+    <path d="m527 169 135-67 154 77-139 70z" fill="#1d4359" stroke="#4098ad"/>
+    <path d="m527 169 150 80v11l-150-80z" fill="#23374a"/>
+    <path d="m677 249 139-70v11l-139 70z" fill="#152532"/>
+    <path d="m550 152 128 65 113-57v20l-113 57-128-65z" fill="#314b60" stroke="#728a9b"/>
+    <path d="m678 217 113-57v20l-113 57z" fill="#213749"/>
+    <path d="m550 152 112-56 129 64-113 57z" fill="url(#metal)" stroke="#d0e9f1"/>
+    <path d="m569 152 94-46 110 55-95 47z" fill="#172a37" stroke="#b2c7d5"/>
+    <g fill="none" stroke="#64879a" stroke-width="1.3">
+      <path d="m584 155 42-21 27 13m-50 19 33-16 13 7m-22 21 33-17m68 7 21-10-35-18m-8 42 17-8m-58 20 26-13m-19-67 31 15"/>
+    </g>
+    <path d="m624 155 42-21 54 27-43 22-53-27z" fill="#46e9ff" opacity=".28" stroke="#54f3ff" stroke-width="8">
+      <animate attributeName="opacity" values=".24;.62;.24" dur="2.4s" repeatCount="2"/>
+    </path>
+    <path d="m629 155 38-19 48 24-38 20z" fill="url(#die)" stroke="#94f8ff"/>
+    <path d="m642 155 25-12 35 17-25 13zm7 4 25-12m-18 16 25-13m-18 17 25-13m-37-3 35 17m-27-21 35 17" fill="none" stroke="#c1faff" stroke-opacity=".6"/>
+    <path d="m576 179 10 5m10 5 10 5m10 5 10 5m10 5 10 5m10 5 10 5m29-2 10-5m10-5 10-5m10-5 10-5m10-5 10-5m10-5 10-5" fill="none" stroke="#a8c6d4" stroke-width="2"/>
+    <g font-family="system-ui, Segoe UI, sans-serif">
+      <path d="M50 77h40" stroke="#70f2ff" stroke-width="2"/>
+      <text x="47" y="153" font-size="61" font-weight="700" letter-spacing="-2.5" fill="url(#type)">Saiesh Khadpe</text>
+      <text x="51" y="183" font-size="21" font-weight="520" fill="#d1e0e9">Electronics Engineer</text>
+      <text x="51" y="216" font-size="15" letter-spacing="1.1" fill="#7bf1ff" clip-path="url(#typing)">FPGA &amp; IC Design  /  Research</text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="878" height="328" rx="24" fill="none" stroke="#3b5265"/>
+</svg>
